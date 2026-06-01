@@ -1,0 +1,202 @@
+<! DOCTYPE html
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Blogr Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <!-- NAVIGATION -->
+        <nav class="navbar">
+
+            <h2 class="logo">Blogr</h2>
+    
+            <ul class="nav-links" id="navLinks">
+                <li>Product</li>
+                <li>Company</li>
+                <li>Connect</li>
+            </ul>
+
+            <div class="buttons">
+                <button class="login">Login</button>
+                <button class="signup">Sign Up</button>
+            </div>
+
+        </nav>
+        <div class="hamburger" onclick="toggleMenu()">
+          ☰
+        </div>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <h1>A modern publishing platform</h1>
+
+        <p>
+            Grow your audience and build your online brand
+        </p>
+
+        <div class="hero-buttons">
+            <button class="start">Start for Free</button>
+            <button class="learn">Learn More</button>
+        </div>
+
+        <form class="email-form" id="emailForm">
+            <input type="email" id="emailInput" name="email" placeholder="Enter your email address" required>
+            <button type="submit">Subscribe</button>
+            <p class="error-message" id="emailError" aria-live="polite"></p>
+        </form>
+
+    </section>
+
+  </header>
+  <!-- FUTURE SECTION -->
+
+<section class="future-section">
+
+  <h2>Designed for the future</h2>
+
+  <div class="future-container">
+
+    <!-- TEXT SIDE -->
+    <div class="future-text">
+
+      <h3>Introducing an extensible editor</h3>
+
+      <p>
+        Blogr features an intuitive interface which lets you focus on creating content easily.
+      </p>
+
+      <h3>Robust content management</h3>
+
+      <p>
+        Flexible content management enables users to move through posts efficiently.
+      </p>
+
+    </div>
+
+    <!-- IMAGE SIDE -->
+    <div class="future-image">
+
+      <img src="images/illustration-editor-desktop.svg" alt="Editor Image">
+
+    </div>
+
+  </div>
+
+</section>
+<!-- INFRASTRUCTURE SECTION -->
+
+<section class="infrastructure">
+
+  <div class="infrastructure-container">
+
+    <!-- IMAGE -->
+    <div class="infra-image">
+
+      <img src="images/illustration-phones.svg" alt="Phones">
+
+    </div>
+
+    <!-- TEXT -->
+    <div class="infra-text">
+
+      <h2>State of the Art Infrastructure</h2>
+
+      <p>
+        With reliability and speed in mind, worldwide data centers provide the backbone for ultra-fast connectivity.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+<!-- FINAL CONTENT SECTION -->
+
+<section class="final-section">
+
+  <div class="final-container">
+
+    <!-- IMAGE -->
+    <div class="final-image">
+
+      <img src="images/illustration-laptop-desktop.svg" alt="Laptop">
+
+    </div>
+
+    <!-- TEXT -->
+    <div class="final-text">
+
+      <h3>Free, open, simple</h3>
+
+      <p>
+        Blogr is a free and open source application backed by a large community of developers.
+      </p>
+
+      <h3>Powerful tooling</h3>
+
+      <p>
+        Batteries included. We built a simple and straightforward CLI tool.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+ <script src="script.js"></script>
+
+ <!-- FOOTER -->
+
+<footer class="footer">
+
+  <div class="footer-container">
+
+    <div>
+      <h2>Blogr</h2>
+    </div>
+
+    <div>
+      <h4>Product</h4>
+
+      <ul>
+        <li>Overview</li>
+        <li>Pricing</li>
+        <li>Marketplace</li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>Company</h4>
+
+      <ul>
+        <li>About</li>
+        <li>Team</li>
+        <li>Blog</li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>Connect</h4>
+
+      <ul>
+        <li>Contact</li>
+        <li>Newsletter</li>
+        <li>LinkedIn</li>
+      </ul>
+    </div>
+
+  </div>
+
+</footer>
+ </body>
+ </html>

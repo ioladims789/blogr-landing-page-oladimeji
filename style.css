@@ -1,0 +1,347 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+
+.header{
+  background: linear-gradient(to right, #ff8f70, #ff3d54);
+  color:white;
+  padding:40px;
+  border-bottom-left-radius:100px;
+}
+
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  font-size:32px;
+}
+
+.nav-links{
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.buttons button{
+  padding:10px 20px;
+  border:none;
+  border-radius: 20px;
+  cursor:pointer;
+}
+
+.login{
+  background:transparent;
+  color:white;
+  border: 1px solid white;
+}
+
+.signup{
+  background:white;
+  color:#ff3d54;
+}
+
+/* HERO */
+
+.hero{
+  text-align:center;
+  margin-top: 100px
+}
+
+.hero h1{
+  font-size:50px;
+  margin-top:20px;
+}
+
+.hero p{
+  margin-buttom:30px;
+  font-size:18px;
+}
+
+.hero-buttons button{
+  padding: 12px 25px;
+  border:none;
+  border-radius:25px;
+  margin: 10px;
+  cursor:pointer;
+}
+
+.start{
+  background:white;
+  color:#ff3d54;
+}
+
+.learn{
+  background:transparent;
+  color:white;
+  border: 1px solid white;
+}
+/* FUTURE SECTION */
+
+.future-section{
+  padding:100px 50px;
+}
+
+.future-section h2{
+  text-align:center;
+  font-size:40px;
+  margin-bottom:60px;
+  color:#1f3f5b;
+}
+
+.future-container{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:50px;
+}
+
+.future-text{
+  width:50%;
+}
+
+.future-text h3{
+  margin-bottom:20px;
+  color:#1f3f5b;
+}
+
+.future-text p{
+  margin-bottom:40px;
+  line-height:1.8;
+  color:#4b5862;
+}
+
+.future-image img{
+  width:100%;
+  max-width:500px;
+}
+/* INFRASTRUCTURE SECTION */
+
+.infrastructure{
+  background:#2c2d3f;
+  color:white;
+  padding:80px 50px;
+  border-top-right-radius:100px;
+  border-bottom-left-radius:100px;
+}
+
+.infrastructure-container{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:50px;
+}
+
+.infra-image img{
+  width:100%;
+  max-width:400px;
+}
+
+.infra-text{
+  width:50%;
+}
+
+.infra-text h2{
+  font-size:40px;
+  margin-bottom:20px;
+}
+
+.infra-text p{
+  line-height:1.8;
+  color:#d1d1d1;
+}
+/* FINAL SECTION */
+
+.final-section{
+  padding:100px 50px;
+}
+
+.final-container{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:50px;
+}
+
+.final-image img{
+  width:100%;
+  max-width:500px;
+}
+
+.final-text{
+  width:50%;
+}
+
+.final-text h3{
+  margin-bottom:20px;
+  color:#1f3f5b;
+  font-size:28px;
+}
+
+.final-text p{
+  margin-bottom:40px;
+  line-height:1.8;
+  color:#4b5862;
+}
+/* FOOTER */
+
+.footer{
+  background:#25252d;
+  color:white;
+  padding:80px 50px;
+  border-top-right-radius:100px;
+}
+
+.footer-container{
+  display:flex;
+  justify-content:space-between;
+}
+
+.footer h4{
+  margin-bottom:20px;
+}
+
+.footer ul{
+  list-style:none;
+}
+
+.footer li{
+  margin-bottom:10px;
+  color:#c8c8cb;
+}
+/* RESPONSIVE DESIGN */
+
+@media(max-width:768px){
+
+  /* NAVBAR */
+
+  .navbar{
+    flex-direction:column;
+    gap:20px;
+  }
+
+  .nav-links{
+    flex-direction:column;
+    align-items:center;
+  }
+
+  .buttons{
+    display:flex;
+    gap:10px;
+  }
+
+  /* HERO */
+
+  .hero h1{
+    font-size:35px;
+  }
+
+  .hero p{
+    font-size:16px;
+  }
+
+  /* FUTURE SECTION */
+
+  .future-container{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .future-text{
+    width:100%;
+  }
+
+  /* INFRASTRUCTURE SECTION */
+
+  .infrastructure-container{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .infra-text{
+    width:100%;
+  }
+
+  .infra-text h2{
+    font-size:30px;
+  }
+
+  /* FINAL SECTION */
+
+  .final-container{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .final-text{
+    width:100%;
+  }
+
+  /* FOOTER */
+
+  .footer-container{
+    flex-direction:column;
+    text-align:center;
+    gap:40px;
+  }
+
+}
+/* HAMBURGER MENU */
+
+.hamburger{
+  display:none;
+  font-size:30px;
+  cursor:pointer;
+}
+
+/* MOBILE MENU */
+
+@media(max-width:768px){
+
+  .hamburger{
+    display:block;
+  }
+
+  .nav-links{ss
+    display:none;
+  }
+
+  .nav-links.active{
+    display:flex;
+  }
+
+}
+/* HOVER EFFECTS */
+
+.nav-links li:hover{
+  color:#ffd6cf;
+  cursor:pointer;
+}
+
+.login:hover{
+  background:white;
+  color:#ff3d54;
+}
+
+.signup:hover{
+  background:#ffd6cf;
+}
+
+.hero-buttons button:hover{
+  opacity:0.8;
+}
+
+.footer li:hover{
+  color:white;
+  cursor:pointer;
+}
