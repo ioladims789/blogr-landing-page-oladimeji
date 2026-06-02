@@ -21,7 +21,7 @@ if (emailForm && emailInput && emailError) {
 
     if (!emailInput.checkValidity()) {
       event.preventDefault();
-      emailError.textContent = 'oniadeoyemathew@gmail.com';
+      emailError.textContent = 'quamzyhorpey03@gmail.com';
       emailInput.focus();
       return;
     }
